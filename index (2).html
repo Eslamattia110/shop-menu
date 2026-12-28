@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>المنيو</title>
+<style>
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  html,body{margin:0;padding:0;background:#fff;color:#111}
+  html{scroll-padding-top:70px}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;font-size:17px;line-height:1.5}
+  .wrap{max-width:640px;margin:0 auto;padding:0 16px 40px}
+  header{padding:22px 0 16px;border-bottom:3px solid #111}
+  h1{margin:0;font-size:30px;line-height:1.2;font-weight:800;letter-spacing:-.2px}
+  .sub{margin:6px 0 0;font-size:15px;color:#333;font-weight:600}
+  nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #d9d9d9;
+      margin:0 -16px;padding:10px 16px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+  nav a{display:inline-block;margin-inline-start:6px;padding:7px 12px;border:1.5px solid #111;
+        border-radius:999px;color:#111;text-decoration:none;font-size:14px;font-weight:700}
+  nav a:first-child{margin-inline-start:0}
+  nav a:active{background:#111;color:#fff}
+  section{padding-top:26px;scroll-margin-top:70px}
+  h2{margin:0 0 12px;font-size:21px;font-weight:800;padding-inline-start:10px;border-inline-start:5px solid #111}
+  ul{list-style:none;margin:0;padding:0}
+  li{padding:12px 0;border-bottom:1px solid #ececec}
+  li:last-child{border-bottom:0}
+  .row{display:flex;align-items:baseline;gap:10px}
+  .name{font-size:17px;font-weight:700;flex:0 1 auto}
+  .dots{flex:1 1 auto;border-bottom:2px dotted #c9c9c9;transform:translateY(-4px);min-width:14px}
+  .price{font-size:18px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .price small{font-size:13px;font-weight:700;margin-inline-start:2px}
+  .desc{margin:3px 0 0;font-size:14.5px;color:#444;line-height:1.45}
+  footer{margin-top:34px;padding-top:16px;border-top:2px solid #111;font-size:14px;color:#333;font-weight:600}
+  footer p{margin:4px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>منيو الكافيه</h1>
+    <p class="sub">الأسعار بالجنيه المصري</p>
+  </header>
+
+  <nav>
+    <a href="#hot">مشروبات ساخنة</a><a href="#cold">باردة وعصائر</a><a href="#food">ساندويتشات</a><a href="#sweet">حلويات</a>
+  </nav>
+
+  <section id="hot">
+    <h2>مشروبات ساخنة</h2>
+    <ul>
+      <li><div class="row"><span class="name">شاي</span><span class="dots"></span><span class="price">10 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">شاي بلبن</span><span class="dots"></span><span class="price">18 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">قهوة تركي</span><span class="dots"></span><span class="price">25 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">قهوة فرنساوي</span><span class="dots"></span><span class="price">30 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">نسكافيه</span><span class="dots"></span><span class="price">25 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">كابتشينو</span><span class="dots"></span><span class="price">40 <small>ج.م</small></span></div>
+        <p class="desc">مع رغوة لبن</p></li>
+      <li><div class="row"><span class="name">لاتيه</span><span class="dots"></span><span class="price">45 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">سحلب</span><span class="dots"></span><span class="price">35 <small>ج.م</small></span></div>
+        <p class="desc">بالمكسرات والقرفة</p></li>
+      <li><div class="row"><span class="name">هوت شوكليت</span><span class="dots"></span><span class="price">40 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">قرفة باللبن</span><span class="dots"></span><span class="price">22 <small>ج.م</small></span></div></li>
+    </ul>
+  </section>
+
+  <section id="cold">
+    <h2>مشروبات باردة وعصائر</h2>
+    <ul>
+      <li><div class="row"><span class="name">عصير مانجو</span><span class="dots"></span><span class="price">40 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">عصير برتقال</span><span class="dots"></span><span class="price">30 <small>ج.م</small></span></div>
+        <p class="desc">طازج</p></li>
+      <li><div class="row"><span class="name">عصير ليمون</span><span class="dots"></span><span class="price">25 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">عصير فراولة</span><span class="dots"></span><span class="price">40 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">عصير قصب</span><span class="dots"></span><span class="price">15 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">تمر هندي</span><span class="dots"></span><span class="price">15 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">كركديه</span><span class="dots"></span><span class="price">15 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">خروب</span><span class="dots"></span><span class="price">15 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">آيس كوفي</span><span class="dots"></span><span class="price">45 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">سموذي مانجو</span><span class="dots"></span><span class="price">50 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">مياه معدنية</span><span class="dots"></span><span class="price">10 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">مشروب غازي</span><span class="dots"></span><span class="price">20 <small>ج.م</small></span></div></li>
+    </ul>
+  </section>
+
+  <section id="food">
+    <h2>ساندويتشات ووجبات خفيفة</h2>
+    <ul>
+      <li><div class="row"><span class="name">توست جبنة</span><span class="dots"></span><span class="price">35 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">توست دجاج</span><span class="dots"></span><span class="price">55 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">ساندويتش حلومي</span><span class="dots"></span><span class="price">45 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">كرواسون جبنة</span><span class="dots"></span><span class="price">30 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">بيتزا صغيرة</span><span class="dots"></span><span class="price">60 <small>ج.م</small></span></div>
+        <p class="desc">جبنة وطماطم</p></li>
+      <li><div class="row"><span class="name">بطاطس مقلية</span><span class="dots"></span><span class="price">30 <small>ج.م</small></span></div></li>
+    </ul>
+  </section>
+
+  <section id="sweet">
+    <h2>حلويات</h2>
+    <ul>
+      <li><div class="row"><span class="name">تشيز كيك</span><span class="dots"></span><span class="price">55 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">براوني شوكولاتة</span><span class="dots"></span><span class="price">45 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">كيك شوكولاتة</span><span class="dots"></span><span class="price">40 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">كرواسون شوكولاتة</span><span class="dots"></span><span class="price">35 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">بسبوسة</span><span class="dots"></span><span class="price">25 <small>ج.م</small></span></div></li>
+      <li><div class="row"><span class="name">أم علي</span><span class="dots"></span><span class="price">45 <small>ج.م</small></span></div></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>الأسعار بالجنيه المصري.</p>
+    <p>نسخة تجريبية: الأصناف والأسعار للعرض ويمكن تعديلها.</p>
+  </footer>
+
+</div>
+</body>
+</html>
